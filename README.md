@@ -88,10 +88,33 @@ lib/
 
 ## 📸 Screenshots
 
-<img width="1080" height="2436" alt="39235" src="https://github.com/user-attachments/assets/7a5abe22-546c-460d-b80a-d3edf1039e3d" />
-<img width="1080" height="2436" alt="39234" src="https://github.com/user-attachments/assets/2d1cdf48-5d99-4066-85d2-20e5b1fc8efc" />
-<img width="1080" height="2436" alt="39232" src="https://github.com/user-attachments/assets/d72375df-fcce-41ec-9a6c-34c6ffa16d8c" />
-<img width="1080" height="2436" alt="39233" src="https://github.com/user-attachments/assets/1a6e3e89-b642-4875-bd1f-0974f5a65bcc" />
+## 📸 Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/7a5abe22-546c-460d-b80a-d3edf1039e3d" width="250"/><br>
+      <b>Dashboard</b>
+    </td>
+    <td width="20"></td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/2d1cdf48-5d99-4066-85d2-20e5b1fc8efc" width="250"/><br>
+      <b>Transactions</b>
+    </td>
+  </tr>
+  <tr><td colspan="3" height="20"></td></tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d72375df-fcce-41ec-9a6c-34c6ffa16d8c" width="250"/><br>
+      <b>Analytics</b>
+    </td>
+    <td></td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/1a6e3e89-b642-4875-bd1f-0974f5a65bcc" width="250"/><br>
+      <b>Settings</b>
+    </td>
+  </tr>
+</table>
 
 
 ## 🗺️ Roadmap
